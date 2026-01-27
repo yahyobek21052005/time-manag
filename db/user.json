@@ -1,0 +1,15 @@
+[
+  { "id": 1, "email": "fazliddin@gmail.com", "password": "123456" },
+  {
+    "id": 2,
+    "email": "yaxyo@gmail.com",
+    "password": "$2b$10$kfLWrzqECHM0lLVWohxUl.zdMPRKcpg.oWEszX9yp.iVZcxMNF0Mm",
+    "token": "ioewryoiqewyroiqwyearoiqwyeioryqeiworyqwoiyrqwieoyqweoiyheqrwoiyrqweoiyrioqew"
+  },
+  {
+    "id": 3,
+    "email": "yaxyo1@gmail.com",
+    "password": "$2b$10$oLEUESGeuqMKTXeHwWrsReZE6tOj/xi2LeS6ZqOCDzV/7lLX6vlJ6",
+    "token": "ioewryoiqewyroiqwyearoiqwyeioryqeiworyqwoiyrqwieoyqweoiyheqrwoiyrqweoiyrioqew"
+  }
+]
