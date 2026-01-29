@@ -31,7 +31,7 @@ function updateTask(req, res) {
   const { title, completed } = req.body;
 
   const tasks = JSON.parse(fs.readFileSync(taskFile, "utf-8"));
-  const findTask = tasks.find((task) => task.id === taskId);
+  const findTask = tasks.find(task => task.id === taskId);
   if (!findTask) {
     return res.status(400).json({ message: "No task is found." });
   }
